@@ -1,0 +1,41 @@
+> **Generated from [`docs/decision-log.md`](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md) — do not edit here.**
+> Edit the source file and run `php bin/wiki-sync.php`. Changing a settled
+> decision means amending its ADR, not editing a wiki page.
+
+# Decision log
+
+Every architectural decision, every alternative considered, and the specific reason each one lost. Two entries are reversals kept as failures rather than edited out — that is the standard the log is held to.
+
+**27 decisions recorded.**
+
+| ADR | Decision | Status |
+|---|---|---|
+| [ADR-001](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-001--extensibility-layered-kernel--runtime-schema-engine) | Extensibility: layered kernel + runtime schema engine | decided |
+| [ADR-002](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-002--delivery-hybrid-headless-core--blade-theme-layer) | Delivery: hybrid headless core + Blade theme layer | decided |
+| [ADR-003](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-003--admin-ui-blade--livewire-reverses-an-earlier-pick) | Admin UI: Blade + Livewire (REVERSES an earlier pick) | ⚠️ amended |
+| [ADR-004](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-004--monetization-open-core--paid-first-party-modules--hosting) | Monetization: open core + paid first-party modules + hosting | decided |
+| [ADR-005](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-005--licensing-and-trademark-two-instruments-not-one) | Licensing and trademark: two instruments, not one | decided |
+| [ADR-006](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-006--schema-storage-json--generated-columns) | Schema storage: JSON + generated columns | ⚠️ amended |
+| [ADR-007](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-007--migration-a-source-agnostic-adapter-framework) | Migration: a source-agnostic adapter framework | ⚠️ amended |
+| [ADR-008](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-008--build-on-full-filament-v5-panels) | Build on full Filament v5 panels | decided |
+| [ADR-009](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-009--multi-tenancy-in-core-enforced-fail-closed-by-the-kernel) | Multi-tenancy in core, enforced fail-closed by the kernel | decided |
+| [ADR-010](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-010--one-entry-model-with-a-type-discriminator) | One `Entry` model with a type discriminator | decided |
+| [ADR-011](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-011--v10-scope-cut) | v1.0 scope cut | decided |
+| [ADR-012](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-012--admin-routing-entity-type-as-a-route-parameter) | Admin routing: entity type as a route parameter | decided |
+| [ADR-013](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-013--php-84-minimum-85-as-ci-primary) | PHP 8.4 minimum, 8.5 as CI primary | decided |
+| [ADR-014](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-014--public-repository-from-the-first-commit) | Public repository from the first commit | decided |
+| [ADR-015](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-015--three-storage-strategies-not-one) | Three storage strategies, not one | decided |
+| [ADR-016](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-016--media-are-entries) | Media are entries | decided |
+| [ADR-017](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-017--content-translation-entry-level-rows-with-per-field-scope) | Content translation: entry-level rows with per-field scope | ⚠️ amended |
+| [ADR-018](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-018--product-internationalization-is-a-requirement-not-a-nice-to-have) | Product internationalization is a requirement, not a nice-to-have | decided |
+| [ADR-019](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-019--path-segments-encode-resource-identity-everything-else-is-state) | Path segments encode resource identity; everything else is state | decided |
+| [ADR-020](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-020--privacy-by-design-classification-redactable-revisions-payload-free-audit) | Privacy by design: classification, redactable revisions, payload-free audit | decided |
+| [ADR-021](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-021--sites-a-third-structural-level-and-filaments-tenant-is-the-site) | Sites: a third structural level, and Filament's tenant is the Site | decided |
+| [ADR-022](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-022--scoped-configuration-sparse-overrides-resolved-org--site-group--site) | Scoped configuration: sparse overrides resolved org → site group → site | decided |
+| [ADR-023](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-023--governance-stated-bdfl-with-binding-commitments-and-a-disclosed-conflict) | Governance: stated BDFL, with binding commitments and a disclosed conflict | decided |
+| [ADR-024](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-024--testing-pest-a-docker-engine-matrix-and-browser-tests-that-open-a-real-browser) | Testing: Pest, a Docker engine matrix, and browser tests that open a real browser | decided |
+| [ADR-025](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-025--laravel-boost-a-development-dependency-and-kitsune-ships-guidelines-rather-than-the-runtime) | Laravel Boost: a development dependency, and Kitsune ships guidelines rather than the runtime | decided |
+| [ADR-026](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-026--self-hosting-one-command-no-database-server-no-phone-home) | Self-hosting: one command, no database server, no phone-home | ⚠️ amended |
+| [ADR-027](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-027--the-resource-floor-is-a-designed-constraint-with-a-number) | The resource floor is a designed constraint, with a number | decided |
+
+Read the full log for the reasoning and the rejected alternatives — the summaries above are navigation, not substance.
