@@ -6,7 +6,7 @@
 
 Every architectural decision, every alternative considered, and the specific reason each one lost. Two entries are reversals kept as failures rather than edited out — that is the standard the log is held to.
 
-**27 decisions recorded.**
+**28 decisions recorded.**
 
 | ADR | Decision | Status |
 |---|---|---|
@@ -37,5 +37,6 @@ Every architectural decision, every alternative considered, and the specific rea
 | [ADR-025](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-025--laravel-boost-a-development-dependency-and-kitsune-ships-guidelines-rather-than-the-runtime) | Laravel Boost: a development dependency, and Kitsune ships guidelines rather than the runtime | decided |
 | [ADR-026](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-026--self-hosting-one-command-no-database-server-no-phone-home) | Self-hosting: one command, no database server, no phone-home | ⚠️ amended |
 | [ADR-027](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-027--the-resource-floor-is-a-designed-constraint-with-a-number) | The resource floor is a designed constraint, with a number | decided |
+| [ADR-028](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-028--a-generated-column-is-named-for-its-projection-not-for-its-owner) | A generated column is named for its projection, not for its owner | decided |
 
 Read the full log for the reasoning and the rejected alternatives — the summaries above are navigation, not substance.
