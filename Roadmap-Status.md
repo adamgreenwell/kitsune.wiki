@@ -8,7 +8,7 @@ Progress by phase. There is no external deadline and scope is not cut to hit a d
 
 | Phase | Progress | Items |
 |---|---|---|
-| Phase 0 — Legal and repo foundations | `██████░░░░` | 10/16 |
+| Phase 0 — Legal and repo foundations | `████████░░` | 12/16 |
 | Phase 1 — Remaining spikes | `████████░░` | 5/6 |
 | Phase 2 — Tenancy kernel, fail-closed | `██████████` | 13/13 |
 | Phase 3 — Kernel | `░░░░░░░░░░` | 0/8 |
