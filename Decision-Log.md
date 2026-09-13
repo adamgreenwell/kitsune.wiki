@@ -6,7 +6,7 @@
 
 Every architectural decision, every alternative considered, and the specific reason each one lost. Two entries are reversals kept as failures rather than edited out — that is the standard the log is held to.
 
-**30 decisions recorded.**
+**32 decisions recorded.**
 
 | ADR | Decision | Status |
 |---|---|---|
@@ -40,5 +40,7 @@ Every architectural decision, every alternative considered, and the specific rea
 | [ADR-028](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-028--a-generated-column-is-named-for-its-projection-not-for-its-owner) | A generated column is named for its projection, not for its owner | decided |
 | [ADR-029](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-029--core-describes-a-control-the-panel-builds-it) | Core describes a control; the panel builds it | decided |
 | [ADR-030](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-030--kitsunecmsorg-runs-on-kitsune-so-the-site-waits-for-the-blueprint) | kitsunecms.org runs on Kitsune, so the site waits for the blueprint | decided |
+| [ADR-031](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-031--an-authored-pattern-is-validated-against-a-published-grammar-not-screened-for-known-divergences) | An authored pattern is validated against a published grammar, not screened for known divergences | ⚠️ amended |
+| [ADR-032](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-032--the-mark-reduces-to-a-unit-not-to-a-lesser-fox-and-it-is-adopted-provisionally) | The mark reduces to a unit, not to a lesser fox, and it is adopted provisionally | decided |
 
 Read the full log for the reasoning and the rejected alternatives — the summaries above are navigation, not substance.
