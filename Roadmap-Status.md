@@ -11,8 +11,8 @@ Progress by phase. There is no external deadline and scope is not cut to hit a d
 | Phase 0 — Legal and repo foundations | `████████░░` | 12/16 |
 | Phase 1 — Remaining spikes | `██████████` | 6/6 |
 | Phase 2 — Tenancy kernel, fail-closed | `██████████` | 13/13 |
-| Phase 3 — Kernel | `█░░░░░░░░░` | 1/8 |
-| Phase 4 — The schema engine | `█████████░` | 13/14 |
+| Phase 3 — Kernel | `███░░░░░░░` | 2/8 |
+| Phase 4 — The schema engine | `██████████` | 14/14 |
 | Phase 5 — Blueprints | `░░░░░░░░░░` | 0/4 |
 | Phase 6 — v1.0 hardening | `░░░░░░░░░░` | 0/6 |
 | v1.1 — API and theming | `░░░░░░░░░░` | 0/6 |

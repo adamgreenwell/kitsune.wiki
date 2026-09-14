@@ -6,7 +6,7 @@
 
 Every architectural decision, every alternative considered, and the specific reason each one lost. Two entries are reversals kept as failures rather than edited out — that is the standard the log is held to.
 
-**32 decisions recorded.**
+**33 decisions recorded.**
 
 | ADR | Decision | Status |
 |---|---|---|
@@ -42,5 +42,6 @@ Every architectural decision, every alternative considered, and the specific rea
 | [ADR-030](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-030--kitsunecmsorg-runs-on-kitsune-so-the-site-waits-for-the-blueprint) | kitsunecms.org runs on Kitsune, so the site waits for the blueprint | decided |
 | [ADR-031](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-031--an-authored-pattern-is-validated-against-a-published-grammar-not-screened-for-known-divergences) | An authored pattern is validated against a published grammar, not screened for known divergences | ⚠️ amended |
 | [ADR-032](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-032--the-mark-reduces-to-a-unit-not-to-a-lesser-fox-and-it-is-adopted-provisionally) | The mark reduces to a unit, not to a lesser fox, and it is adopted provisionally | decided |
+| [ADR-033](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-033--kitsune-owns-its-rbac-and-a-permission-is-a-string-a-role-holds) | Kitsune owns its RBAC, and a permission is a string a role holds | decided |
 
 Read the full log for the reasoning and the rejected alternatives — the summaries above are navigation, not substance.
