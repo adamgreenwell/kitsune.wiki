@@ -22,7 +22,7 @@ Every architectural decision, every alternative considered, and the specific rea
 | [ADR-010](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-010--one-entry-model-with-a-type-discriminator) | One `Entry` model with a type discriminator | decided |
 | [ADR-011](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-011--v10-scope-cut) | v1.0 scope cut | decided |
 | [ADR-012](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-012--admin-routing-entity-type-as-a-route-parameter) | Admin routing: entity type as a route parameter | decided |
-| [ADR-013](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-013--php-84-minimum-85-as-ci-primary) | PHP 8.4 minimum, 8.5 as CI primary | decided |
+| [ADR-013](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-013--php-84-minimum-85-as-ci-primary) | PHP 8.4 minimum, 8.5 as CI primary | ⚠️ amended |
 | [ADR-014](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-014--public-repository-from-the-first-commit) | Public repository from the first commit | decided |
 | [ADR-015](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-015--three-storage-strategies-not-one) | Three storage strategies, not one | decided |
 | [ADR-016](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-016--media-are-entries) | Media are entries | decided |
