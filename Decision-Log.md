@@ -6,7 +6,7 @@
 
 Every architectural decision, every alternative considered, and the specific reason each one lost. Two entries are reversals kept as failures rather than edited out — that is the standard the log is held to.
 
-**35 decisions recorded.**
+**37 decisions recorded.**
 
 | ADR | Decision | Status |
 |---|---|---|
@@ -45,5 +45,7 @@ Every architectural decision, every alternative considered, and the specific rea
 | [ADR-033](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-033--kitsune-owns-its-rbac-and-a-permission-is-a-string-a-role-holds) | Kitsune owns its RBAC, and a permission is a string a role holds | ⚠️ amended |
 | [ADR-034](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-034--the-skeleton-trusts-a-proxy-on-its-own-host-for-the-client-address-only) | The skeleton trusts a proxy on its own host, for the client address only | decided |
 | [ADR-035](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-035--a-release-is-built-by-one-script-both-servers-run-pinned-to-the-commit-stage-rehearsed) | A release is built by one script both servers run, pinned to the commit stage rehearsed | decided |
+| [ADR-036](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-036--chat-support-runs-as-its-own-service-and-kitsune-talks-to-it-over-the-network) | Chat support runs as its own service, and Kitsune talks to it over the network | decided |
+| [ADR-037](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-037--a-reader-is-not-a-panel-user-and-gets-a-guard-of-their-own) | A reader is not a panel user, and gets a guard of their own | decided |
 
 Read the full log for the reasoning and the rejected alternatives — the summaries above are navigation, not substance.
