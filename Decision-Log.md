@@ -6,7 +6,7 @@
 
 Every architectural decision, every alternative considered, and the specific reason each one lost. Two entries are reversals kept as failures rather than edited out — that is the standard the log is held to.
 
-**37 decisions recorded.**
+**38 decisions recorded.**
 
 | ADR | Decision | Status |
 |---|---|---|
@@ -18,7 +18,7 @@ Every architectural decision, every alternative considered, and the specific rea
 | [ADR-006](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-006--schema-storage-json--generated-columns) | Schema storage: JSON + generated columns | ⚠️ amended |
 | [ADR-007](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-007--migration-a-source-agnostic-adapter-framework) | Migration: a source-agnostic adapter framework | ⚠️ amended |
 | [ADR-008](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-008--build-on-full-filament-v5-panels) | Build on full Filament v5 panels | decided |
-| [ADR-009](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-009--multi-tenancy-in-core-enforced-fail-closed-by-the-kernel) | Multi-tenancy in core, enforced fail-closed by the kernel | decided |
+| [ADR-009](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-009--multi-tenancy-in-core-enforced-fail-closed-by-the-kernel) | Multi-tenancy in core, enforced fail-closed by the kernel | ⚠️ amended |
 | [ADR-010](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-010--one-entry-model-with-a-type-discriminator) | One `Entry` model with a type discriminator | decided |
 | [ADR-011](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-011--v10-scope-cut) | v1.0 scope cut | decided |
 | [ADR-012](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-012--admin-routing-entity-type-as-a-route-parameter) | Admin routing: entity type as a route parameter | decided |
@@ -47,5 +47,6 @@ Every architectural decision, every alternative considered, and the specific rea
 | [ADR-035](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-035--a-release-is-built-by-one-script-both-servers-run-pinned-to-the-commit-stage-rehearsed) | A release is built by one script both servers run, pinned to the commit stage rehearsed | ⚠️ amended |
 | [ADR-036](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-036--chat-support-runs-as-its-own-service-and-kitsune-talks-to-it-over-the-network) | Chat support runs as its own service, and Kitsune talks to it over the network | decided |
 | [ADR-037](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-037--a-reader-is-not-a-panel-user-and-gets-a-guard-of-their-own) | A reader is not a panel user, and gets a guard of their own | decided |
+| [ADR-038](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-038--a-module-is-a-composer-package-core-keeps-a-receipt-for-and-the-kernel-is-a-record-and-a-refusal) | A module is a Composer package core keeps a receipt for, and the kernel is a record and a refusal | decided |
 
 Read the full log for the reasoning and the rejected alternatives — the summaries above are navigation, not substance.
