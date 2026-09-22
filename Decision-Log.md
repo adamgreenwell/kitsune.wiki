@@ -48,6 +48,6 @@ Every architectural decision, every alternative considered, and the specific rea
 | [ADR-036](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-036--chat-support-runs-as-its-own-service-and-kitsune-talks-to-it-over-the-network) | Chat support runs as its own service, and Kitsune talks to it over the network | decided |
 | [ADR-037](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-037--a-reader-is-not-a-panel-user-and-gets-a-guard-of-their-own) | A reader is not a panel user, and gets a guard of their own | decided |
 | [ADR-038](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-038--a-module-is-a-composer-package-core-keeps-a-receipt-for-and-the-kernel-is-a-record-and-a-refusal) | A module is a Composer package core keeps a receipt for, and the kernel is a record and a refusal | ⚠️ amended |
-| [ADR-039](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-039--a-blueprint-is-an-org-scoped-apply-with-a-receipt-and-reverse-is-a-refusal) | A blueprint is an org-scoped apply with a receipt, and reverse is a refusal | decided |
+| [ADR-039](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-039--a-blueprint-is-an-org-scoped-apply-with-a-receipt-and-reverse-is-a-refusal) | A blueprint is an org-scoped apply with a receipt, and reverse is a refusal | ⚠️ amended |
 
 Read the full log for the reasoning and the rejected alternatives — the summaries above are navigation, not substance.
