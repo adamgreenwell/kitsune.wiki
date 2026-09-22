@@ -6,7 +6,7 @@
 
 Every architectural decision, every alternative considered, and the specific reason each one lost. Two entries are reversals kept as failures rather than edited out — that is the standard the log is held to.
 
-**40 decisions recorded.**
+**41 decisions recorded.**
 
 | ADR | Decision | Status |
 |---|---|---|
@@ -25,7 +25,7 @@ Every architectural decision, every alternative considered, and the specific rea
 | [ADR-013](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-013--php-84-minimum-85-as-ci-primary) | PHP 8.4 minimum, 8.5 as CI primary | ⚠️ amended |
 | [ADR-014](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-014--public-repository-from-the-first-commit) | Public repository from the first commit | decided |
 | [ADR-015](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-015--three-storage-strategies-not-one) | Three storage strategies, not one | decided |
-| [ADR-016](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-016--media-are-entries) | Media are entries | decided |
+| [ADR-016](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-016--media-are-entries) | Media are entries | ⚠️ amended |
 | [ADR-017](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-017--content-translation-entry-level-rows-with-per-field-scope) | Content translation: entry-level rows with per-field scope | ⚠️ amended |
 | [ADR-018](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-018--product-internationalization-is-a-requirement-not-a-nice-to-have) | Product internationalization is a requirement, not a nice-to-have | ⚠️ amended |
 | [ADR-019](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-019--path-segments-encode-resource-identity-everything-else-is-state) | Path segments encode resource identity; everything else is state | decided |
@@ -50,5 +50,6 @@ Every architectural decision, every alternative considered, and the specific rea
 | [ADR-038](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-038--a-module-is-a-composer-package-core-keeps-a-receipt-for-and-the-kernel-is-a-record-and-a-refusal) | A module is a Composer package core keeps a receipt for, and the kernel is a record and a refusal | ⚠️ amended |
 | [ADR-039](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-039--a-blueprint-is-an-org-scoped-apply-with-a-receipt-and-reverse-is-a-refusal) | A blueprint is an org-scoped apply with a receipt, and reverse is a refusal | ⚠️ amended |
 | [ADR-040](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-040--commerce-is-a-module-entitlements-are-a-kernel-guard-and-v10-waits-for-both) | Commerce is a module, entitlements are a kernel guard, and v1.0 waits for both | decided |
+| [ADR-041](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-041--media-bytes-are-private-by-default-sanitised-on-the-way-in-and-have-no-derivatives-yet) | Media bytes are private by default, sanitised on the way in, and have no derivatives yet | decided |
 
 Read the full log for the reasoning and the rejected alternatives — the summaries above are navigation, not substance.
