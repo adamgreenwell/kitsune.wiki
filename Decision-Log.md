@@ -6,7 +6,7 @@
 
 Every architectural decision, every alternative considered, and the specific reason each one lost. Two entries are reversals kept as failures rather than edited out — that is the standard the log is held to.
 
-**38 decisions recorded.**
+**39 decisions recorded.**
 
 | ADR | Decision | Status |
 |---|---|---|
@@ -39,7 +39,7 @@ Every architectural decision, every alternative considered, and the specific rea
 | [ADR-027](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-027--the-resource-floor-is-a-designed-constraint-with-a-number) | The resource floor is a designed constraint, with a number | ⚠️ amended |
 | [ADR-028](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-028--a-generated-column-is-named-for-its-projection-not-for-its-owner) | A generated column is named for its projection, not for its owner | decided |
 | [ADR-029](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-029--core-describes-a-control-the-panel-builds-it) | Core describes a control; the panel builds it | decided |
-| [ADR-030](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-030--kitsunecmsorg-runs-on-kitsune-so-the-site-waits-for-the-blueprint) | kitsunecms.org runs on Kitsune, so the site waits for the blueprint | decided |
+| [ADR-030](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-030--kitsunecmsorg-runs-on-kitsune-so-the-site-waits-for-the-blueprint) | kitsunecms.org runs on Kitsune, so the site waits for the blueprint | ⚠️ amended |
 | [ADR-031](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-031--an-authored-pattern-is-validated-against-a-published-grammar-not-screened-for-known-divergences) | An authored pattern is validated against a published grammar, not screened for known divergences | ⚠️ amended |
 | [ADR-032](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-032--the-mark-reduces-to-a-unit-not-to-a-lesser-fox-and-it-is-adopted-provisionally) | The mark reduces to a unit, not to a lesser fox, and it is adopted provisionally | provisional · ⚠️ amended |
 | [ADR-033](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-033--kitsune-owns-its-rbac-and-a-permission-is-a-string-a-role-holds) | Kitsune owns its RBAC, and a permission is a string a role holds | ⚠️ amended |
@@ -48,5 +48,6 @@ Every architectural decision, every alternative considered, and the specific rea
 | [ADR-036](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-036--chat-support-runs-as-its-own-service-and-kitsune-talks-to-it-over-the-network) | Chat support runs as its own service, and Kitsune talks to it over the network | decided |
 | [ADR-037](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-037--a-reader-is-not-a-panel-user-and-gets-a-guard-of-their-own) | A reader is not a panel user, and gets a guard of their own | decided |
 | [ADR-038](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-038--a-module-is-a-composer-package-core-keeps-a-receipt-for-and-the-kernel-is-a-record-and-a-refusal) | A module is a Composer package core keeps a receipt for, and the kernel is a record and a refusal | ⚠️ amended |
+| [ADR-039](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-039--a-blueprint-is-an-org-scoped-apply-with-a-receipt-and-reverse-is-a-refusal) | A blueprint is an org-scoped apply with a receipt, and reverse is a refusal | decided |
 
 Read the full log for the reasoning and the rejected alternatives — the summaries above are navigation, not substance.
