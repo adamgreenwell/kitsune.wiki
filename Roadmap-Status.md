@@ -15,7 +15,7 @@ Progress by phase. There is no external deadline and scope is not cut to hit a d
 | Phase 4 — The schema engine | `██████████` | 14/14 |
 | Phase 5 — Blueprints | `█████░░░░░` | 2/4 |
 | Phase 5a — Commerce and entitlements | `████████░░` | 6/8 |
-| Phase 6 — v1.0 hardening | `░░░░░░░░░░` | 0/6 |
+| Phase 6 — v1.0 hardening | `██░░░░░░░░` | 1/6 |
 | v1.1 — API and theming, ~~reader accounts~~ and the privacy tooling | `░░░░░░░░░░` | 0/9 |
 | v1.2 — Plugin SDK and API freeze | `░░░░░░░░░░` | 0/7 |
 | v1.3 — Migration adapter framework | `░░░░░░░░░░` | 0/6 |
