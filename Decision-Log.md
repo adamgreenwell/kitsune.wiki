@@ -6,7 +6,7 @@
 
 Every architectural decision, every alternative considered, and the specific reason each one lost. Two entries are reversals kept as failures rather than edited out — that is the standard the log is held to.
 
-**43 decisions recorded.**
+**44 decisions recorded.**
 
 | ADR | Decision | Status |
 |---|---|---|
@@ -53,5 +53,6 @@ Every architectural decision, every alternative considered, and the specific rea
 | [ADR-041](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-041--media-bytes-are-private-by-default-sanitised-on-the-way-in-and-have-no-derivatives-yet) | Media bytes are private by default, sanitised on the way in, and have no derivatives yet | ⚠️ amended |
 | [ADR-042](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-042--the-media-admin-shared-by-default-uploaded-through-one-path-and-withdrawn-from-the-web-when-deleted) | The media admin: shared by default, uploaded through one path, and withdrawn from the web when deleted | ⚠️ amended |
 | [ADR-043](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-043--documentation-is-a-source-snapshot-searchable-without-a-running-application) | Documentation is a source snapshot, searchable without a running application | decided |
+| [ADR-044](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-044--the-trademark-policy-is-published-before-the-mark-is-registered) | The trademark policy is published before the mark is registered | decided |
 
 Read the full log for the reasoning and the rejected alternatives — the summaries above are navigation, not substance.
