@@ -10,7 +10,7 @@ Every architectural decision, every alternative considered, and the specific rea
 
 | ADR | Decision | Status |
 |---|---|---|
-| [ADR-001](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-001--extensibility-layered-kernel--runtime-schema-engine) | Extensibility: layered kernel + runtime schema engine | decided |
+| [ADR-001](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-001--extensibility-layered-kernel--runtime-schema-engine) | Extensibility: layered kernel + runtime schema engine | ⚠️ amended |
 | [ADR-002](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-002--delivery-hybrid-headless-core--blade-theme-layer) | Delivery: hybrid headless core + Blade theme layer | decided |
 | [ADR-003](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-003--admin-ui-blade--livewire-reverses-an-earlier-pick) | Admin UI: Blade + Livewire (REVERSES an earlier pick) | ⚠️ amended |
 | [ADR-004](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-004--monetization-open-core--paid-first-party-modules--hosting) | Monetization: open core + paid first-party modules + hosting | decided |
