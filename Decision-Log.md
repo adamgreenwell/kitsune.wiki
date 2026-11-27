@@ -17,7 +17,7 @@ Every architectural decision, every alternative considered, and the specific rea
 | [ADR-005](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-005--licensing-and-trademark-two-instruments-not-one) | Licensing and trademark: two instruments, not one | decided |
 | [ADR-006](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-006--schema-storage-json--generated-columns) | Schema storage: JSON + generated columns | ⚠️ amended |
 | [ADR-007](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-007--migration-a-source-agnostic-adapter-framework) | Migration: a source-agnostic adapter framework | ⚠️ amended |
-| [ADR-008](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-008--build-on-full-filament-v5-panels) | Build on full Filament v5 panels | decided |
+| [ADR-008](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-008--build-on-full-filament-v5-panels) | Build on full Filament v5 panels | ⚠️ amended |
 | [ADR-009](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-009--multi-tenancy-in-core-enforced-fail-closed-by-the-kernel) | Multi-tenancy in core, enforced fail-closed by the kernel | ⚠️ amended |
 | [ADR-010](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-010--one-entry-model-with-a-type-discriminator) | One `Entry` model with a type discriminator | decided |
 | [ADR-011](https://github.com/adamgreenwell/kitsune/blob/main/docs/decision-log.md#adr-011--v10-scope-cut) | v1.0 scope cut | ⚠️ amended |
